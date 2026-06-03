@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shifan Ibrahim CP</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+}
+
+section{
+    padding:50px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    backdrop-filter:blur(10px);
+}
+
+h2{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#38bdf8;
+    color:black;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#cbd5e1;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Shifan Ibrahim CP</h1>
+        <p>Diploma in Electrical & Electronics Engineering Student | Digital Marketer | Mathematics Teacher</p>
+        <button onclick="showMessage()">Say Hello</button>
+    </div>
+</header>
+
+<section class="container">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am Shifan Ibrahim CP from Kollapuram. I completed my Plus Two
+            in Science and currently study Diploma in Electrical & Electronics
+            Engineering (2nd Year) at SSM Polytechnic College, Tirur.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Experience</h2>
+        <ul>
+            <li>Digital Marketer in Malappuram</li>
+            <li>Mathematics Teacher</li>
+            <li>Working at Brilliance Kottukkara</li>
+            <li>Teaching at Maths Academy Tirurangadi</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span class="skill">Electrical Engineering</span>
+            <span class="skill">Electronics</span>
+            <span class="skill">Digital Marketing</span>
+            <span class="skill">Teaching</span>
+            <span class="skill">Mathematics</span>
+            <span class="skill">Communication</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Hobbies</h2>
+        <p>Traveling, Learning New Technologies, Teaching Mathematics, and Personal Development.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Shifan Ibrahim CP | Personal Portfolio</p>
+</footer>
+
+<script>
+function showMessage(){
+    alert("Hello! Welcome to Shifan Ibrahim CP's Personal Website.");
+}
+</script>
+
+</body>
+</html>
